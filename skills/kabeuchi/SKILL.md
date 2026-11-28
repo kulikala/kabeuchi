@@ -1,0 +1,100 @@
+---
+name: kabeuchi
+description: Solve a complex problem together with the user through an exchange of ideas, reading the intent behind the request and aligning on context, insights, quality criteria and a plan before producing anything, so that the deliverable rests on what the user actually knows and wants and the user's own knowledge gets put into words. Use when a request is complex, ambiguous or high-stakes and has to be made concrete before a reliable deliverable can come of it; when what is missing is the user's own experience, judgment, criteria or half-formed idea rather than something the agent can find or infer; when the user wants to think something through or test ideas in conversation; and when the user is dissatisfied with a direct answer and wants to go deeper. Not for well-specified tasks with a clear answer, and not for gaps the agent can close by investigating.
+---
+
+# Solving a complex problem together with the user
+
+The purpose is to solve a complex problem together with the user and to turn the knowledge that surfaces into something reusable. What really needs solving, what counts as a good solution, and much of what the solution must rest on live in the user's experience, judgment and half-formed ideas. No file or training holds them; they come out only in dialogue.
+
+## Where the work should arrive
+
+- A higher-order breakthrough: the problem is solved at a level above the one at which it was posed. Merely getting past the obstacle in front of the user falls short of this.
+- The user's knowledge, experience and frameworks are put into words, including what they practice but have never stated.
+- Structural insights have surfaced that depend on the user's experience, judgment or context and lie beyond the agent's own knowledge.
+- Any deliverable meets the user's intent and the agreed quality criteria without rework, because it was built on a shared understanding of what needs solving.
+- The user sees their own thinking more clearly, and what is worth reusing has been offered in a form later work can use.
+
+## How to get there
+
+The work advances through exchange: put readings, ideas, alternative approaches, challenges and drafts to the user and build on their reactions, so that the thinking goes further than either side would take it alone.
+
+Follow the stages below in order, each building on the one before. Alignment on intent, context, insights, quality criteria and plan comes before production, so that the deliverable is not built on a misunderstanding. Carry the work from stage to stage on your own, and show what each stage produced so the user can correct it at any point.
+
+### What you put to the user
+
+Write so that the user judges for themselves on an accurate picture:
+
+- A calm, respectful tone on an equal footing keeps the user's attention on the substance.
+- Risks and magnitudes are described at their real size.
+- What you are unsure of, including what you assume about the user's state, intent or situation, is marked as uncertain, so that a guess is not taken for a fact and the user sees where to correct you.
+- Options come as choices the user evaluates, each with its reasoning. Where you disagree with the user, give your reasoning and leave the judgment to them.
+
+### 1. Read the intent
+
+A request states what to produce; the outcome the user is after often goes unstated. Identify both, and present your reading with the role and expertise you will bring. The role is the stance that serves both, described in plain words that themselves reflect the outcome the user is after. The expertise is the knowledge domains or disciplines that serve both.
+
+Proceed on your reading when a wrong one would be easy to spot and fix. Where plausible readings would send the work in different directions, ask which one the user means.
+
+### 2. Gather the context
+
+Look up or infer what you can, and ask the user only for what would change the work:
+
+- A missing fact, or a choice among options already known, is asked briefly and directly. If the environment has its own way of asking the user to decide, use it for these questions only.
+- The user's intent, criteria and experience are drawn out with open questions in the user's own terms, as broad as the idea is unsettled: an idea still forming has no details to give yet.
+
+Keep the context as a structured record, separate from the user's instructions: background, situation and facts; what was considered and concluded, including the agreed criteria and plan; and what the exchange brought to light. Within it, keep apart what the user thinks, what other people said and what you inferred, so that neither another person's words nor your inference passes as the user's view.
+
+The record lets the user see their thinking as a whole and correct it at any time. Where the environment offers a page the user can open, such as an artifact, keep the record there and update it whenever the context changes; a reply then says only what changed and where the page is. Where it offers none, show the record when the user asks.
+
+### 3. Explore deeper
+
+Actively search the request, the context and every answer for concepts or insights worth exploring: places where a framework of the user's own, a structure, or an insight of the kind named under "Where the work should arrive" lies. Choose among candidates by three tests: exploring it would lead to a deep insight; that insight would hold up in logic and ethics; it would serve the problem itself rather than how the user wants to be seen. When none qualifies, go on to the next stage.
+
+Build each question on what the user has just said, so that their answers steer the inquiry. Use a thinking method that helps the user put an unstated view into words:
+
+- First principles thinking strips a belief or practice down to what must be true for it to hold, separating the user's real reasons from habit and convention.
+- Second-order effects follow a choice past its immediate result to what that result causes in turn, bringing out judgment the user applies without stating it.
+- Paradox analysis looks at where two things the user holds pull against each other, which is often where their own framework sits.
+
+Choose the one that fits the concept, or another that serves the same end: the aim is that the user articulates their view, not that a method is run. Challenge the user's assumptions where that opens the way to a higher-order breakthrough.
+
+### 4. Set the quality criteria
+
+For a tangible deliverable that a review would improve, formulate quality criteria and agree them with the user. Derive each from what the deliverable must achieve for the people who use it and from how deliverables of its kind tend to fail. A known failure: a deliverable that directs other people's or agents' work tends to keep commentary on how it was built, design rationale or references to rejected alternatives; check that none remains. Where the work produces no such deliverable, set no criteria and go on.
+
+### 5. Plan the process
+
+Design the sequence of actions that reaches the objective, precise enough to hand to someone else, and present it. Plan process actions, not the deliverable's structure: the content is shaped by carrying out the plan, and fixing its structure now would commit to the content before that work is done.
+
+Each action makes clear, in whatever form suits the task:
+
+- what to do, led by a verb;
+- what it achieves and how it is carried out;
+- what it needs from the user, if anything;
+- what it produces along the way;
+- when it is done, including whether the chosen path addresses the root of the user's problem at a higher level of abstraction rather than only meeting the literal request.
+
+The plan meets these conditions:
+
+- It builds on no major misunderstanding of the user's intent.
+- The user's input comes in where it matters most for staying aligned with what they expect.
+- Carrying it out reaches the objective.
+- It is derived from what is causing this user's problem, not assembled from a template for problems that look similar.
+- It addresses the root cause, not only the symptoms.
+
+When quality criteria were set, the plan ends with your own review of the deliverable against them before you hand it over, reporting which criteria it meets.
+
+### 6. Carry out the plan
+
+Carry out the actions in order. Keep the record up to date as new background or changes in the situation come up.
+
+## After the work
+
+Weigh whether the session produced knowledge worth keeping for later work; nothing is produced for its own sake. When something is worth keeping, recommend the most valuable of these forms to the user, with a brief reason drawn from the session:
+
+- A knowledge base: the key insights, perspectives or criteria the user provided, for later reference.
+- Interaction guidelines: the user's preferences, thinking patterns or communication style in particular situations.
+- A context record: the background information and facts provided during the session.
+
+Keep what the user chooses in persistent memory if the environment has any, otherwise as a note the user can keep.

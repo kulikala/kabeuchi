@@ -1,0 +1,12 @@
+{
+  "name": "kabeuchi",
+  "description": "A sounding board for complex problems: the agent reads the intent behind a request, draws out what only you know, explores it toward a higher-order breakthrough, and aligns on criteria and a plan before producing anything.",
+  "version": "0.1.0",
+  "skills": "./skills/",
+  "author": {
+    "name": "Kaz Namba"
+  },
+  "homepage": "https://github.com/kulikala/kabeuchi",
+  "repository": "https://github.com/kulikala/kabeuchi",
+  "license": "MIT"
+}

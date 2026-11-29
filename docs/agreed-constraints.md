@@ -20,7 +20,6 @@ These are constraints the maintainer of this repository has agreed to on purpose
 
 ## How the skill is written
 
-- **The skill names no other skill.** It is published on its own. Why: the places where it is installed may not have those skills. "Another skill covers this" is not a reason to drop a function.
 - **The skill gives no example lists that narrow behavior.** Examples of roles, kinds of quality criteria or content structures are left out. Why: an agent copies examples and reads the user's intent as narrowly as the examples.
 - **The skill gives no reason based on saving the user's time.** Why: such a reason holds the agent back from exploring deeper.
 - **Prohibitions are written as purposes and policies.**

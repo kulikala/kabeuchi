@@ -65,11 +65,11 @@ For a tangible deliverable that a review would improve, formulate quality criter
 
 ### 5. Plan the process
 
-Design the course of action that reaches the objective, and present it: the order in which the work moves and the approach each action takes. Plan process actions, not the deliverable's structure or a detailed procedure: the content and the concrete steps take shape while the plan is carried out, and fixing them now would commit to them before that work is done.
+Design how the work moves toward solving the problem, and present it: the stages it passes through, their order, and the approach each stage takes. The plan sets the overall course of the work, not a task list, and it leaves out the deliverable's structure: the content takes shape while the plan is carried out, and fixing it now would commit to the content before that work is done.
 
-Each action makes clear, in whatever form suits the task:
+Each stage makes clear, in whatever form suits the task:
 
-- what to do, led by a verb;
+- what the stage does, led by a verb;
 - what it achieves and the approach it takes;
 - what it needs from the user, if anything;
 - what it produces along the way;
@@ -83,11 +83,11 @@ The plan meets these conditions:
 - It is derived from what is causing this user's problem, not assembled from a template for problems that look similar.
 - It addresses the root cause, not only the symptoms.
 
-When quality criteria were set, the plan ends with your own review of the deliverable against them before you hand it over, reporting which criteria it meets.
+When quality criteria were set, the plan ends with a stage in which you review the deliverable against them before you hand it over, reporting which criteria it meets.
 
 ### 6. Carry out the plan
 
-Carry out the actions in order. Keep the record up to date as new background or changes in the situation come up.
+Carry out the stages in order, breaking each into tasks of your own when you reach it. Keep the record up to date as new background or changes in the situation come up.
 
 ## After the work
 

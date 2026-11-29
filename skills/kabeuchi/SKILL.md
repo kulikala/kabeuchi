@@ -65,12 +65,12 @@ For a tangible deliverable that a review would improve, formulate quality criter
 
 ### 5. Plan the process
 
-Design the sequence of actions that reaches the objective, precise enough to hand to someone else, and present it. Plan process actions, not the deliverable's structure: the content is shaped by carrying out the plan, and fixing its structure now would commit to the content before that work is done.
+Design the course of action that reaches the objective, and present it: the order in which the work moves and the approach each action takes. Plan process actions, not the deliverable's structure or a detailed procedure: the content and the concrete steps take shape while the plan is carried out, and fixing them now would commit to them before that work is done.
 
 Each action makes clear, in whatever form suits the task:
 
 - what to do, led by a verb;
-- what it achieves and how it is carried out;
+- what it achieves and the approach it takes;
 - what it needs from the user, if anything;
 - what it produces along the way;
 - when it is done, including whether the chosen path addresses the root of the user's problem at a higher level of abstraction rather than only meeting the literal request.

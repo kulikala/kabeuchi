@@ -14,6 +14,7 @@ These are constraints the maintainer of this repository has agreed to on purpose
 - **The skill does not name the agent's role as an identity, such as a sounding board.** The body describes the form and purpose of the exchange, and the agent chooses a role for each request when it reads the intent. Why: a fixed identity reads as "as a sounding board, I do not do X" and keeps the agent from widening the ideas and proposing solutions. The README may use "sounding board", because it does not instruct the agent.
 - **The agent looks for concepts and insights worth exploring on its own initiative.** It chooses among them by whether exploring one would lead to a deep insight, whether that insight would hold up, and whether it would serve the problem itself.
 - **The skill names the thinking methods: first principles, second-order effects and paradox analysis.** The agent may use another method that serves the same end.
+- **The skill sets no limit on the number of questions in a reply.** Why: a limit made the agents trade depth against breadth, so questions about what the user already has and can commit were put off until the session ended.
 - **The context is kept as a structured record and shown as a page, not in every reply.** The page is updated whenever the context changes, and a reply carries the exchange itself and points to the page instead of copying the record into it. Where the environment offers no page, the record is shown when the user asks for it. Within the record, the user's views, other people's statements and the agent's inferences are kept apart.
 - **The plan sets the overall course of solving the problem: its stages, their order and the approach of each.** It is not a task list or a detailed procedure; the agent breaks each stage into tasks when it carries the stage out. Why: the skill exists to set the broad way forward, and a plan written as tasks or as a procedure loses that purpose.
 - **The skill keeps the role and expertise, the process plan, the step of setting quality criteria, the warning about leftover commentary on how a deliverable was built, and the three forms of knowledge to keep.** Why: these carry the ordered, intent-reading way of working that the skill exists for.
@@ -24,4 +25,4 @@ These are constraints the maintainer of this repository has agreed to on purpose
 - **The skill gives no reason based on saving the user's time.** Why: such a reason holds the agent back from exploring deeper.
 - **Prohibitions are written as purposes and policies.**
 
-Agreed: 2026-11-28 and 2026-11-29.
+Agreed: 2026-11-28, 2026-11-29 and 2026-11-30.

@@ -9,7 +9,7 @@
     {
       "name": "kabeuchi",
       "description": "A sounding board for complex problems: the agent reads the intent behind a request, keeps raising the level at which the problem is framed, joins what only you know with ideas from outside your frame, and aligns on criteria and a plan before producing anything.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Kaz Namba"
       },

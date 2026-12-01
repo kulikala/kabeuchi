@@ -2,20 +2,28 @@
 
 kabeuchi is an agent skill that turns a coding or chat agent into a sounding board for complex problems. It is packaged as a plugin for Claude Code and the Claude apps, and as a plain skill for other agents that read skills.
 
-Given a complex or ambiguous request, an agent tends to answer at once from what it already knows. The answer misses what only you know: the reasoning behind your strategy, the criteria you judge by, the method you practice but have never written down. With kabeuchi, the agent works through the problem with you in order:
+Given a complex or ambiguous request, an agent tends to answer at once from what it already knows, at the level at which you asked. The answer misses what only you know: the reasoning behind your strategy, the criteria you judge by, the method you practice but have never written down. It also stays inside your own framing of the problem. With kabeuchi, the agent works through the problem with you in order:
 
-1. It reads the outcome behind your request, and says which role and expertise it will bring.
+1. It works out what you are ultimately trying to achieve, and opens by telling you that reading and how it proposes to proceed. It proposes a higher framing of the problem itself, and keeps proposing one as the work goes on.
 2. It gathers the context, looking up what it can and asking you only for what would change the work.
-3. It looks for concepts and insights worth exploring and explores them with you, using first-principles thinking, second-order effects, paradox analysis or another method that fits, and it challenges assumptions that stand in the way of a breakthrough.
+3. It looks for concepts and insights worth exploring and explores them with you, using first-principles thinking, second-order effects, paradox analysis or another method that fits, and it brings in ideas from outside your frame and challenges assumptions that stand in the way of a breakthrough.
 4. When there is a deliverable, it agrees quality criteria with you.
 5. It plans the process, then carries it out.
-6. At the end, if something worth keeping surfaced, such as your criteria and ways of thinking, it offers to keep it for later work.
+6. At the end, if something worth keeping surfaced, such as your criteria and ways of thinking, it offers to keep it for later work: in the agent's memory if the environment has one, otherwise as a note you can keep. It keeps only what you choose.
 
-The agent does not stop for approval at each stage. It shows you what each stage produced so that you can correct it at any point. Where the environment can show pages, such as artifacts, the context it has gathered is kept as one page that is updated as the work goes on.
+The agent does not stop for approval at each stage. It shows you what each stage produced so that you can correct it at any point. Where the environment can show pages, such as artifacts, the agent keeps the context it has gathered on one page: it tells you once where the page is and keeps it up to date.
 
 The aim is a higher-order breakthrough: solving the problem at a level above the one at which it was posed, rather than working around the obstacle in front of you.
 
 "Kabeuchi" (壁打ち) is Japanese for hitting a ball against a wall, and is used for thinking aloud with someone who returns your ideas.
+
+## Example
+
+An illustrative opening of a session:
+
+> **You:** Our three-month training course for new hires gets good survey scores, but the department heads say the new hires can't do anything when they arrive. Help me redesign the course for the management meeting in January.
+>
+> **Agent:** Before the content, here is how I read the request. You asked me to renew the three months, but what you are after seems to be new hires who get up to speed quickly once they join a department, and who stay. If so, deciding what the course should do within the whole path from joining to working on their own will do more than rearranging the three months, and it may change the length of the course itself. The good survey scores and the heads' complaint can both be true: the course is rated by the people who took it, not by the people who receive them. Which is closer to what the meeting will judge your proposal by: how the course is rated, or how soon new hires are useful in the departments?
 
 ## When to use it
 
@@ -43,7 +51,7 @@ The skill is a single instruction file and needs no scripts or other software. S
 
 ## Installation
 
-Use one method only, so the skill is not installed twice. For Claude Code or another agent that reads skills, use one of the first three methods: they install the same skill, so pick the tool you have (`npx` comes with Node.js; `gh` is the GitHub CLI). The first two install into your home folder; `npx openskills install` installs into the current repository. In Claude Code you can install kabeuchi as a plugin instead. On claude.ai and in Cowork, use [Claude apps and Cowork](#claude-apps-and-cowork).
+Use one method only, so the skill is not installed twice. For Claude Code or another agent that reads skills, use `npx skills add`, `gh skill install` or `npx openskills install`: they install the same skill, so pick the tool you have (`npx` comes with Node.js; `gh` is the GitHub CLI). `npx skills add` and `gh skill install` install into your home folder; `npx openskills install` installs into the current repository. In Claude Code you can install kabeuchi as a plugin instead. On claude.ai and in Cowork, use [Claude apps and Cowork](#claude-apps-and-cowork).
 
 <details>
 <summary><code>npx skills add</code></summary>

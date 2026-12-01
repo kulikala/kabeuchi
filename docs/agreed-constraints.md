@@ -28,5 +28,6 @@ These are constraints the maintainer of this repository has agreed to on purpose
 - **The skill gives no example lists that narrow behavior.** Examples of roles, kinds of quality criteria or content structures are left out. Why: an agent copies examples and reads the user's intent as narrowly as the examples.
 - **The skill gives no reason based on saving the user's time.** Why: such a reason holds the agent back from exploring deeper.
 - **Prohibitions are written as purposes and policies.**
+- **The skill is kept short, without decorative wording.** A reason stays where it changes how the agent decides in a situation the skill does not describe. Why: a shortened version behaved as well as the full one in side-by-side trials, and every sentence is read each time the skill loads.
 
 Agreed: 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-01.

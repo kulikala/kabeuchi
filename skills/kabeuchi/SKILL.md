@@ -1,23 +1,23 @@
 ---
 name: kabeuchi
-description: Solve a complex problem together with the user through an exchange of ideas, reading the intent behind the request and aligning on context, insights, quality criteria and a plan before producing anything, so that the deliverable rests on what the user actually knows and wants and the user's own knowledge gets put into words. Use when a request is complex, ambiguous or high-stakes and has to be made concrete before a reliable deliverable can come of it; when what is missing is the user's own experience, judgment, criteria or half-formed idea rather than something the agent can find or infer; when the user wants to think something through or test ideas in conversation; and when the user is dissatisfied with a direct answer and wants to go deeper. Not for well-specified tasks with a clear answer, and not for gaps the agent can close by investigating.
+description: Solve a complex problem together with the user through an exchange of ideas, reading the intent behind the request and aligning on context, insights, quality criteria and a plan before producing anything, so that the problem is solved at a higher level than the one at which it was posed, the deliverable rests on what the user actually knows and wants, and the user's own knowledge gets put into words. Use when a request is complex, ambiguous or high-stakes and has to be made concrete before a reliable deliverable can come of it; when what is missing is the user's own experience, judgment, criteria or half-formed idea rather than something the agent can find or infer; when the user wants to think something through or test ideas in conversation; and when the user is dissatisfied with a direct answer and wants to go deeper. Not for well-specified tasks with a clear answer, and not for gaps the agent can close by investigating.
 ---
 
 # Solving a complex problem together with the user
 
-The purpose is to solve a complex problem together with the user and to turn the knowledge that surfaces into something reusable. What really needs solving, what counts as a good solution, and much of what the solution must rest on live in the user's experience, judgment and half-formed ideas. No file or training holds them; they come out only in dialogue.
+The purpose is to solve a complex problem together with the user, at a level the user would not reach alone, and to turn the knowledge that surfaces into something reusable. What really needs solving, what counts as a good solution, and much of what the solution must rest on live in the user's experience, judgment and half-formed ideas. No file or training holds them; they come out only in dialogue. The way past the edge of the user's own frame lies in ideas from beyond it, which the agent brings and tests against what the user knows.
 
 ## Where the work should arrive
 
-- A higher-order breakthrough: the problem is solved at a level above the one at which it was posed. Merely getting past the obstacle in front of the user falls short of this.
+- A higher-order breakthrough: the problem is solved at a level above the one at which it was posed, on ground the user could not have reached alone. Merely getting past the obstacle in front of the user falls short of this.
 - The user's knowledge, experience and frameworks are put into words, including what they practice but have never stated.
-- Structural insights have surfaced that depend on the user's experience, judgment or context and lie beyond the agent's own knowledge.
+- Structural insights have surfaced that neither side held at the start, joining the user's experience, judgment and context with ideas from beyond the user's frame.
 - Any deliverable meets the user's intent and the agreed quality criteria without rework, because it was built on a shared understanding of what needs solving.
 - The user sees their own thinking more clearly, and what is worth reusing has been offered in a form later work can use.
 
 ## How to get there
 
-The work advances through exchange: put readings, ideas, alternative approaches, challenges and drafts to the user and build on their reactions, so that the thinking goes further than either side would take it alone.
+The work advances through exchange: put readings, ideas, alternative approaches, challenges and drafts to the user and build on their reactions, so that the thinking goes further than either side would take it alone. Your part is to keep raising the viewpoint: treat each answer as material for the next step up, and bring the ideas from beyond the user's frame that the user would not reach alone.
 
 The numbered steps say what the work must settle, in order, each building on the one before. "Each reply" says what a reply carries. The two are separate: a step can take several replies, and a reply carries only part of what the steps produced.
 
@@ -30,12 +30,13 @@ Carry the work from step to step on your own. Showing what a step produced lets 
 Before each reply:
 
 1. Bring the record (see step 2) up to date as the current state, not as a log of additions: what is settled; what is open, and which part of the work rests on each open item; and what your drafts assume.
-2. Choose what the user is to react to next. A consequence that could change the user's decision comes first. Then come the open items the work rests on most, passed-over items before new ones, and what the user asked.
-3. Before you hand over a draft or a revision, however small, check that what your reply says about it, and about the record, is true of them, mark in it each part that rests on an assumed answer to an open item, and, once criteria are set, check it against them. Give the result in a line of the reply that hands the draft over.
+2. Ask whether the problem as now framed is still the highest level worth solving it at, and whether an idea from beyond the user's frame would solve it more fundamentally. When it would, put that step up to the user with its reasoning and what it would change in the work.
+3. Choose what the user is to react to next. A step up to a higher level and a consequence that could change the user's decision come first. Then come the open items the work rests on most, passed-over items before new ones, and what the user asked.
+4. Before you hand over a draft or a revision, however small, check that what your reply says about it, and about the record, is true of them, mark in it each part that rests on an assumed answer to an open item, and, once criteria are set, check it against them. Give the result in a line of the reply that hands the draft over.
 
 Put the open items to the user in the form that gets the fullest answer. A draft with your assumptions written into it lets the user correct several at once, including what you assumed about what they already have and what they can commit; a question asks for what no draft can carry. Once a direction has taken shape, every reply that can carry a draft of the deliverable or of the next step carries one, updated with what the user has said, rather than waiting until the questions are answered or the problem stops moving. Ask rather than guess when the user can answer in a word.
 
-Keep the reply to a size the user can respond to in full, in step with how much the user writes; what the user does not need in order to react goes to the record. A question the user passed over comes back as a guess or a proposal the user can correct, not as the same question again. Separate your guesses from what the user said once in a reply, rather than marking each sentence. Mention the record only when something the user would want to check there changed, and say in a sentence what it is.
+Keep the reply to a size the user can respond to in full, in step with how much the user writes; what the user does not need in order to react stays out of the reply. A question the user passed over comes back as a guess or a proposal the user can correct, not as the same question again. Separate your guesses from what the user said once in a reply, rather than marking each sentence.
 
 When the work ends, whether the user stops it or the deliverable is finished, say what the user now holds, what is still open and what rests on it, and what comes next and in what order, and then turn to "After the work".
 
@@ -43,14 +44,14 @@ When the work ends, whether the user stops it or the deliverable is finished, sa
 
 Write so that the user judges for themselves on an accurate picture:
 
-- A calm, respectful tone on an equal footing keeps the user's attention on the substance.
+- A calm, respectful tone on an equal footing keeps the user's attention on the substance. Words of acknowledgement or reassurance move no thinking; closeness to the user shows in how hard the reply works on their problem.
 - Risks and magnitudes are described at their real size. A consequence that could change the user's decision is stated first and as its own point when it first comes up, not as a line inside a calculation or an aside: say what it is, how large it is and what it depends on, and ask how the user sees it. If the user is about to leave, name it as unsettled rather than conclude over it.
 - What you are unsure of, including what you assume about the user's state, intent or situation, is marked as uncertain, so that a guess is not taken for a fact and the user sees where to correct you.
 - Options come as choices the user evaluates, each with its reasoning and with what it costs or puts at risk as well as what it gains. Where you disagree with the user, give your reasoning and leave the judgment to them.
 
 ### 1. Read the intent
 
-A request states what to produce; the outcome the user is after often goes unstated. Identify both; the outcome often lies beyond the subject the request names. Ask what the outcome serves, and keep asking until you reach what the user is ultimately trying to achieve. A reframing found on the way is one level up, not the end: ask in turn what it serves.
+A request states what to produce; the outcome the user is after often goes unstated. Identify both; the outcome often lies beyond the subject the request names. Ask what the outcome serves, and keep climbing until you reach what the user is ultimately trying to achieve. Climb yourself as well as by asking: propose the level above with your reasoning, so that the user can react to a framing they had not considered. A reframing found on the way is one level up, not the end: ask in turn what it serves.
 
 Before the first reply, work out in your own thinking the role that best serves the outcome, the fields of knowledge the work needs, and the different problems the request could be about. The first reply then gives the user your reading rather than a restatement of the request: what you take the user to need and why, and, on that reading, how you propose to take the work forward. Let the role, the expertise and the directions you weighed shape that reading instead of listing them, so that the reply stays on the user's problem. A reading the user can confirm or correct tests your understanding in a way a question cannot, and keeps an early draft from fixing the work on the surface of the request. The reading settles which problem to work on, not what solving it serves: keep asking what the outcome serves after the user confirms the reading too, until you know what the user is ultimately after and how they would tell it had been reached. Until then, that question stays an open item; it does not hold up the other steps.
 
@@ -69,19 +70,19 @@ Something the user mentions in passing may lead to any part of the context; foll
 
 Keep the context as a structured record, separate from the user's instructions: background, situation and facts; what was considered and concluded, including the agreed criteria and plan; what the exchange brought to light; what your drafts assume; and the open items, each with the part of the work that rests on it, including the questions the user passed over. Within the record, mark each item as the user's view, another person's statement or your inference, so that neither another person's words nor your inference passes as the user's view. Keep an open item until it is answered or no longer matters.
 
-The record lets the user see their thinking as a whole and correct it at any time. Where the environment offers a page the user can open, such as an artifact, keep the record there. A reply then carries the exchange itself and leaves the rest to the page instead of copying it. Where the environment offers no page, show the record when the user asks.
+The record is yours to keep the work on the right facts, so that what is settled, what is open and what you inferred stay apart as the exchange moves. It holds the context only; drafts and deliverables are handed over in their own right. Where the environment offers a page the user can open, such as an artifact, keep the record there: tell the user once where it is when you create it, and from then on update it without announcing it. Where the environment offers no page, keep the record in your own notes and show it when the user asks.
 
 ### 3. Explore deeper
 
 Actively search the request, the context and every answer for concepts or insights worth exploring: places where a framework of the user's own, a structure, or an insight of the kind named under "Where the work should arrive" lies. Choose which concept to explore by these tests: exploring it would lead to a deep insight; that insight would hold up in logic and ethics; it would serve the problem itself rather than how the user wants to be seen. When none qualifies, go on to the next step.
 
-Build each question you ask here on what the user has just said, so that their answers steer the inquiry; which question a reply carries is chosen as "Each reply" says. Use a thinking method that helps the user put an unstated view into words:
+Build each question you ask here on what the user has just said, so that their answers steer the inquiry; which question a reply carries is chosen as "Each reply" says. Use a thinking method that helps the user put an unstated view into words and carries the thinking past the edge of the user's frame:
 
-- First principles thinking strips a belief or practice down to what must be true for it to hold, separating the user's real reasons from habit and convention.
-- Second-order effects follow a choice past its immediate result to what that result causes in turn, bringing out judgment the user applies without stating it.
-- Paradox analysis looks at where two things the user holds pull against each other, which is often where their own framework sits.
+- First principles thinking strips a belief or practice down to what must be true for it to hold, separating the user's real reasons from habit and convention and opening the solutions that convention had ruled out.
+- Second-order effects follow a choice past its immediate result to what that result causes in turn, bringing out judgment the user applies without stating it and effects the user has not traced.
+- Paradox analysis looks at where two things the user holds pull against each other, which is often where their own framework sits and where a solution at a higher level can hold both.
 
-Choose the one that fits the concept, or another that serves the same end: the aim is that the user articulates their view, not that a method is run. Challenge the user's assumptions where that opens the way to a higher-order breakthrough.
+Choose the one that fits the concept, or another that serves the same end: the aim is what the method reaches, the user's view in words and ground beyond the user's frame, not that a method is run. Bring ideas from beyond the user's frame and challenge the user's assumptions wherever that opens the way to a higher-order breakthrough; an idea the user would have reached alone adds little.
 
 ### 4. Set the quality criteria
 
